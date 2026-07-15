@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Caveat", cursive;
+    background: #DCEFFF;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+
+}
+
+.container {
+
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+/* Первая иллюстрация */
+.main-image {
+
+    width: 100%;
+    opacity: 0;
+    animation: appear 1.5s forwards;
+
+}
+
+/* Первый текст */
+.text {
+
+    margin-top: 20px;
+    font-size: 2rem;
+    line-height: 1.15;
+    color: #415A77;
+    opacity: 0;
+    
+    animation: appear 1.2s forwards;
+    animation-delay: 0.8s;
+
+}
+
+/* Кассета */
+.cassette-button {
+
+    position: relative;
+    margin-top: 35px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    opacity: 0;
+
+    animation: appear 1s forwards;
+    animation-delay: 2s;
+    transition: transform 0.2s ease;
+
+}
+
+.cassette-button img {
+
+    width: 270px;
+    display: block;
+
+}
+
+.cassette-label {
+
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    transform: translate(-50%, -50%);
+
+    font-family: "Caveat", cursive;
+    font-size: 1.4rem;
+    color: #30435A;
+    white-space: nowrap;
+
+}
+
+/* эффект нажатия */
+.cassette-button:active {
+
+    transform: scale(0.94);
+
+}
+
+/* Финальная картинка */
+.final-image {
+
+    width:100%;
+    margin-top:35px;
+    opacity:0;
+
+}
+
+.final-text {
+
+    margin-top:15px;
+    font-size:2.2rem;
+    color:#415A77;
+    opacity:0;
+
+}
+
+/* Классы, которые включит JavaScript */
+.show-final {
+
+    opacity: 1;
+    animation: finalAppear 1s forwards;
+
+}
+
+.final-text.show-final {
+
+    opacity: 1;
+
+}
+
+.final-image.show-final {
+
+    opacity: 1;
+
+}
+
+/* Анимации */
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes finalAppear {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(25px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+/* Телефон */
+@media (max-width: 480px) {
+
+    body {
+
+        padding: 20px;
+
+    }
+
+    .text {
+
+        font-size: 1.8rem;
+
+    }
+
+    .cassette-button img {
+
+        width: 230px;
+
+    }
+
+    .final-text {
+
+        font-size: 2rem;
+
+    }
+
+}
+
+body {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}

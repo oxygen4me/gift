@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Сквозь города и страны</title>
+
+    <!-- Шрифт -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Первая иллюстрация -->
+        <img
+            src="img/spb.PNG"
+            alt="Санкт-Петербург"
+            class="main-image"
+            id="mainImage">
+
+        <!-- Первый текст -->
+        <p
+            class="text"
+            id="firstText">
+
+            сквозь города и страны<br>
+            я всегда рядом
+
+        </p>
+
+        <!-- Кассета -->
+        <button
+            class="cassette-button"
+            id="cassetteButton"
+            type="button">
+
+            <img
+                src="img/cassette.PNG"
+                alt="Кассета">
+
+            <span
+                class="cassette-label"
+                id="cassetteLabel">
+
+                послушать
+
+            </span>
+
+        </button>
+
+        <!-- Вторая иллюстрация -->
+        <img
+            src="img/spb2.PNG"
+            alt="Санкт-Петербург"
+            class="final-image"
+            id="finalImage">
+
+        <!-- Финальный текст -->
+        <p
+            class="final-text"
+            id="finalText">
+
+            я люблюб тебя ❤️
+
+        </p>
+
+    </main>
+
+    <!-- Аудио -->
+    <audio id="voiceAudio" preload="auto">
+        <source src="audio/voice.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="clickAudio" preload="auto">
+        <source src="audio/click.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
